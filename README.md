@@ -10,9 +10,9 @@ The script automates Vault startup, PKI configuration, Root CA creation, certifi
                     Developer
                         |
                         v
-                +---------------+
-                |  Vault-CA.ps1 |
-                +-------+-------+
+       +---------------------------------+
+       | Vault-PKI-Interface-Manager.ps1 |
+       +----------------+----------------+
                         |
               +---------+---------+
               |                   |
@@ -79,7 +79,7 @@ Required:
 ### 3. Run the automation
 
 ```powershell
-.\Vault-CA.ps1
+.\Vault-PKI-Interface-Manager.ps1
 ```
 
 The script automatically starts Vault, retrieves the development token, configures the PKI engine, creates the Root CA and signing role, and opens the management menu.
@@ -87,7 +87,7 @@ The script automatically starts Vault, retrieves the development token, configur
 ## Workflow
 
 ```text
-Start Vault-CA.ps1
+Start Vault-PKI-Interface-Manager.ps1
         |
         v
 Check Docker / OpenSSL
